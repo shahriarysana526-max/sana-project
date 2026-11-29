@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>اولین سایت ثنا</title>
+
+    <!-- CSS -->
+    <style>
+        body {
+            background: linear-gradient(135deg, #dbeafe, #c4b5fd);
+            font-family: Tahoma, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .box {
+            background: white;
+            padding: 45px;
+            border-radius: 25px;
+            text-align: center;
+            box-shadow: 0 10px 30px #88888855;
+        }
+
+        h1 {
+            color: #7655c9;
+        }
+
+        p {
+            color: #555;
+            font-size: 20px;
+        }
+
+        button {
+            background: #7655c9;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 12px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+        <h1>سلام! :cherry_blossom:</h1>
+
+        <p>این اولین سایت منه!</p>
+
+        <h2>من ثنا هستم :purple_heart:</h2>
+
+        <button onclick="sayHello()">کلیک کن!</button>
+
+        <p id="message"></p>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        function sayHello() {
+            document.getElementById("message").innerHTML =
+                "به دنیای برنامه نویسی من خوش اومدی! :sparkles:";
+        }
+    </script>
+
+</body>
+</html>
+بارگذاری گفتگوها
